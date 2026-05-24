@@ -8,8 +8,8 @@
   <meta name="CocoaVersion" content="2685.6">
   <style type="text/css">
     p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 11.0px 'PingFang SC'; color: #000000}
-    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 11.0px 'PingFang SC'; color: #000000; min-height: 16.0px}
-    span.s1 {font: 11.0px 'Apple Color Emoji'}
+    span.s1 {font: 13.0px Courier; font-kerning: none; color: #000000; -webkit-text-stroke: 0px #000000}
+    span.s2 {font: 13.0px 'Helvetica Neue'; color: #000000}
   </style>
 </head>
 <body>
@@ -19,8 +19,8 @@
 <p class="p1"><span class="Apple-converted-space">    </span>&lt;meta charset="UTF-8"&gt;</p>
 <p class="p1"><span class="Apple-converted-space">    </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
 <p class="p1"><span class="Apple-converted-space">    </span>&lt;title&gt;Giscus Comments&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- 适配Notion的样式：去边距、透明背景 --&gt;</p>
 <p class="p1"><span class="Apple-converted-space">    </span>&lt;style&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>/* 适配 Notion 的样式：去边距、透明背景 */</p>
 <p class="p1"><span class="Apple-converted-space">        </span>html, body {</p>
 <p class="p1"><span class="Apple-converted-space">            </span>margin: 0;</p>
 <p class="p1"><span class="Apple-converted-space">            </span>padding: 0;</p>
@@ -32,27 +32,21 @@
 <p class="p1"><span class="Apple-converted-space">    </span>&lt;/style&gt;</p>
 <p class="p1">&lt;/head&gt;</p>
 <p class="p1">&lt;body&gt;</p>
-<p class="p2"><br></p>
-<p class="p1">&lt;!--<span class="Apple-converted-space"> </span></p>
-<p class="p1"><span class="Apple-converted-space">  </span><span class="s1">⚠️</span> 注意：只需修改下面 data-repo 中的第二个部分（斜杠后面）</p>
-<p class="p1"><span class="Apple-converted-space">  </span>假设你的 GitHub 用户名是 cc4425-ctrl，仓库名是你自己建的那个</p>
-<p class="p1">--&gt;</p>
-<p class="p1">&lt;script src="https://giscus.app/client.js"</p>
-<p class="p1"><span class="Apple-converted-space">        </span>data-repo="cc4425-ctrl/notion-giscus"</p>
-<p class="p1"><span class="Apple-converted-space">        </span>data-repo-id="R_kgDOSlyTXQ"</p>
-<p class="p1"><span class="Apple-converted-space">        </span>data-category="Announcements"</p>
-<p class="p1"><span class="Apple-converted-space">        </span>data-category-id="DIC_kwDOSlyTXc4C9rf8"</p>
-<p class="p1"><span class="Apple-converted-space">        </span>data-mapping="pathname"</p>
-<p class="p1"><span class="Apple-converted-space">        </span>data-strict="0"</p>
-<p class="p1"><span class="Apple-converted-space">        </span>data-reactions-enabled="1"</p>
-<p class="p1"><span class="Apple-converted-space">        </span>data-emit-metadata="0"</p>
-<p class="p1"><span class="Apple-converted-space">        </span>data-input-position="bottom"</p>
-<p class="p1"><span class="Apple-converted-space">        </span>data-theme="preferred_color_scheme"</p>
-<p class="p1"><span class="Apple-converted-space">        </span>data-lang="zh-CN"</p>
-<p class="p1"><span class="Apple-converted-space">        </span>crossorigin="anonymous"</p>
-<p class="p1"><span class="Apple-converted-space">        </span>async&gt;</p>
-<p class="p1">&lt;/script&gt;</p>
-<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Giscus评论区加载脚本 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;script src="https://giscus.app/client.js"</p>
+<p class="p1"><span class="Apple-converted-space">            </span>data-repo=“cc4425-ctrl/notion-giscus”</p>
+<p class="p1"><span class="Apple-converted-space">            </span>data-repo-id=“<span class="s1">R_kgDOSmWX1Q</span>”</p>
+<p class="p1"><span class="Apple-converted-space">            </span>data-category="General"</p>
+<p class="p1"><span class="Apple-converted-space">            </span>data-category-id="<span class="s2">DIC_kwDOSlyTXc4C9rf8</span>"</p>
+<p class="p1"><span class="Apple-converted-space">            </span>data-mapping="pathname"</p>
+<p class="p1"><span class="Apple-converted-space">            </span>data-strict="0"</p>
+<p class="p1"><span class="Apple-converted-space">            </span>data-reactions-enabled="1"</p>
+<p class="p1"><span class="Apple-converted-space">            </span>data-emit-metadata="0"</p>
+<p class="p1"><span class="Apple-converted-space">            </span>data-input-position="top"</p>
+<p class="p1"><span class="Apple-converted-space">            </span>data-theme="github-light"</p>
+<p class="p1"><span class="Apple-converted-space">            </span>crossorigin="anonymous"</p>
+<p class="p1"><span class="Apple-converted-space">            </span>async&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/script&gt;</p>
 <p class="p1">&lt;/body&gt;</p>
 <p class="p1">&lt;/html&gt;</p>
 </body>
